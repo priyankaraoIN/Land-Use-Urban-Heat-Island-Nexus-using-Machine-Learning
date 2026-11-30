@@ -25,7 +25,7 @@ If you use this code or workflow in your research, please cite the paper above.
 
 Urbanization alters surface energy balances and intensifies the **Urban Heat Island (UHI)** effect. This repository provides reproducible scripts/notebooks for:
 
-- Processing satellite imagery and deriving **Land Surface Temperature (LST)** and **land-use / spectral indices** (e.g., NDVI, NDBI, NDWI, or other indices used in the study).
+- Processing satellite imagery and deriving **Land Surface Temperature (LST)** and **land-use / spectral indices** (e.g., NDVI, NDBI, NDWI, and other indices used in the study).
 - Analyzing **spatio-temporal patterns** across study periods and intra-urban zones.
 - Training, evaluating, and interpreting **machine learning models** to capture non-linear relationships between land use/indices and LST.
 
