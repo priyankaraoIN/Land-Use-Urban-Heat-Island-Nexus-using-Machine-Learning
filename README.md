@@ -1,7 +1,9 @@
 # Land-Use and Urban Heat Island (UHI) Nexus Using Machine Learning
 
-[![Journal](https://img.shields.io/badge/Published%20in-Heliyon%20(2023)-blue)](https://www.cell.com/heliyon/fulltext/S2405-8440(23)05631-1)
-[![License](https://img.shields.io/badge/License-Apache-2.0-green.svg)](LICENSE)
+
+[![Journal](https://img.shields.io/badge/Heliyon-Vol.%209%2C%20Issue%208%20(2023)-blue)](https://doi.org/10.1016/j.heliyon.2023.e18423)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.heliyon.2023.e18423-informational)](https://doi.org/10.1016/j.heliyon.2023.e18423)
+[![License](https://img.shields.io/badge/License-Apache--2.0-green.svg)](LICENSE)
 
 Code and workflows supporting the spatio-temporal analysis of **Land Surface Temperature (LST)**, **land use/land cover (LULC)**, and **spectral/land-use indices** to examine intra-urban heat island dynamics using machine learning.
 
